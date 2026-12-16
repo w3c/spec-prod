@@ -25,7 +25,7 @@ export default async function main(
 		case "bikeshed": {
 			process.env.PIPX_DEFAULT_PYTHON = "python3";
 			await sh("pipx --version");
-			await sh(`pipx install 'bikeshed==7.*' --quiet`, {
+			await sh(`pipx install 'bikeshed==9.*' --quiet`, {
 				env: { PYTHONUSERBASE },
 			});
 			exportVariable("PYTHONUSERBASE", PYTHONUSERBASE);
